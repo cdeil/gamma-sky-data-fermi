@@ -1,0 +1,81 @@
+{
+  "schema": "gamma-sky-count-display-primary-v1",
+  "source_master": {
+    "path": "products/fermi-2020-w962-gc-count-display-v3/display.json",
+    "sha256": "8e0142b4520d66296cb4eb070883d186677acc9d3348c9d0b6403c6760afb1ac"
+  },
+  "source_manifest_sha256": "1374baef6d8ac9dd7bf01c017ef6ceb1a95e251a84f23c0326886e6a19b14479",
+  "scientific_acceptance": {
+    "path": "validation/count-display-v3-accepted-evidence-2026-11-17.json",
+    "sha256": "2da0b1b343ca47f44549b325a1ce1a18b65100cd9789032371312fb678834c91"
+  },
+  "config_sha256": "88d2daa5ce90bc4238c7092de1210d93852450198e0b03e3dd831723d05b2048",
+  "producer_sha256": "078d85c520acc6b7bef4696f75e8ea6c7ba1af3948d5590886281694ba0e28a1",
+  "assets": {
+    "band-0-original.fits": {
+      "bytes": 63360,
+      "sha256": "f0a10ebf86bb16ac3a423278635efbbe38ca513107ab58db872e39121b7a193e",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-0-original.fits",
+        "bytes": 83520,
+        "sha256": "94747d584abc2ab26803cc3a1790a9f136095e29a350ec53f0579c10edec113d"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    },
+    "band-0-local-average.fits": {
+      "bytes": 63360,
+      "sha256": "426bdd2d6866abe7346e5b20b56d63388ad7da1696046dd78b4fbdedf657d973",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-0-local-average.fits",
+        "bytes": 146880,
+        "sha256": "595b9df14ba47dfa633b58b3358477690614b31d3ff1690f2cc97760306cb86b"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    },
+    "band-1-original.fits": {
+      "bytes": 63360,
+      "sha256": "2492cebf39bb0d45d0c42b3ed93c65fe943bbbf731b17772cdad2fd9d24fc69c",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-1-original.fits",
+        "bytes": 83520,
+        "sha256": "73b6b17156fd382e64c2cbec9673c9a854a5d00fbc7d89db71145a848e68bd76"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    },
+    "band-1-local-average.fits": {
+      "bytes": 63360,
+      "sha256": "14154ad1d8c53b8ad596fb5f23b52b82297128a06503f40aa9c358b394e73005",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-1-local-average.fits",
+        "bytes": 146880,
+        "sha256": "eecfa866bf8d3efef86ac03b16c1d525a0e66ac5ff9bb53814db4010c93159be"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    },
+    "band-2-original.fits": {
+      "bytes": 63360,
+      "sha256": "fb8b81761b5c4013cedbf56fa2a7dcb5526b374405ac3f32e7c6b461f34d9701",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-2-original.fits",
+        "bytes": 83520,
+        "sha256": "0b2bc6f70f1d2d48e0839268ce412c8aa55849dc8967b9413fea36a00706a49a"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    },
+    "band-2-local-average.fits": {
+      "bytes": 63360,
+      "sha256": "1abb519c749e7ac8f77bf0ec0c02f3b34098439f0ffd7779c2aa66329f22fa08",
+      "source_fits": {
+        "path": "products/fermi-2020-w962-gc-count-display-v3/band-2-local-average.fits",
+        "bytes": 146880,
+        "sha256": "83ba9cfee363a5cc8aa6c02a01c058e67c83ca5ee1e359eb66402c4ea49a4726"
+      },
+      "role": "exact-primary-HDU-prefix-only"
+    }
+  },
+  "limits": [
+    "Presentation-only exact primary-HDU byte prefixes; no resampling, conversion, averaging, header editing or scientific source mutation.",
+    "Complete original multi-HDU FITS and exact numerical master remain separate immutable downloads.",
+    "Aladin WCS pixel readback is unsupported; numerical inspection uses exact master samples and the shared validated CAR lookup."
+  ]
+}

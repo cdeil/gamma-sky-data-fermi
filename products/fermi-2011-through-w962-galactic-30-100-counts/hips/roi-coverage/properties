@@ -1,0 +1,16 @@
+creator_did = ivo://gamma-sky.local/P/fermi-lat-2011-through-w962-allsky-galactic-nside512-30-100gev/roi-domain
+obs_title = fermi-lat-2011-through-w962-allsky-galactic-nside512-30-100gev approximate ROI-domain fraction
+dataproduct_type = image
+hips_version = 1.4
+hips_release_date = 2026-11-15T08:44Z
+hips_status = public master unclonable
+hips_tile_format = fits
+hips_order = 3
+hips_frame = galactic
+hips_tile_width = 64
+hips_pixel_bitpix = -32
+hips_bunit = 1
+hips_pixel_cut = 0 1
+obs_regime = Gamma-ray
+obs_collection = Fermi-LAT
+hips_processing = Fraction of nside512 cells in approximate ROI-domain mask; not exposure or observed fraction
