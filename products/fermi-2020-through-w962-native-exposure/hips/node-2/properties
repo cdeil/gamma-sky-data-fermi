@@ -1,0 +1,15 @@
+creator_did = ivo://gamma-sky.local/P/fermi-2020-through-w962-native-exposure/node-2
+obs_title = Fermi LAT 2020 through week 962 exposure at 70.71068 GeV
+dataproduct_type = image
+hips_version = 1.4
+hips_status = public master unclonable
+hips_tile_format = fits
+hips_order = 1
+hips_frame = galactic
+hips_tile_width = 64
+hips_pixel_bitpix = -32
+hips_bunit = cm2 s
+hips_pixel_cut = 228853580000 440269540000
+obs_regime = Gamma-ray
+obs_collection = Fermi LAT
+hips_processing = Galactic pixel-center display samples of native FK5 NSIDE64 exposure; order0 is equal-area mean of four order1 display samples; Norder3 Allsky only repeats order1 samples for Aladin
